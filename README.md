@@ -1,58 +1,33 @@
-<h1>Hi, I'm Fabrício Capeletti 👋</h1>
+<a href="https://business.luntrix.com.br"><img src="assets/banner.png" width="100%" alt="Hi, I'm Fabrício Capeletti. Learning AI. Building Luntrix." /></a>
 
-**Aspiring AI Engineer · Founder of [Luntrix](https://business.luntrix.com.br) · High school student in Brazil 🇧🇷**
+<img src="assets/title-about.png" width="100%" alt="About me" />
 
-I build software for real clients, and I'm training to become an AI engineer who ships LLM systems to production: measured, tested and used by real people.
+<img src="assets/about.png" align="left" width="35%" hspace="20" alt="Portrait of Fabrício in profile, in a garden" />
 
-### 🔭 What I'm working on
+I'm the founder of **[Luntrix](https://business.luntrix.com.br)** and a high school student in Brazil, training to become an **AI engineer**.
 
-- **[Luntrix](https://business.luntrix.com.br)**: my tech company. I build AI customer-service agents and automations for businesses (Claude API, Next.js, TypeScript, PostgreSQL).
-- **[School Task Manager](https://github.com/Gerenciador-de-Tarefas-Escolares/school-task-manager-front)**: team project, a task dashboard for students. I build the front-end (React) on top of a Spring Boot API.
-- **Learning in public**: Harvard **CS50P** and **GitHub Foundations (GH-900)** now, **CS50AI** next.
+I'm **obsessed** with what I build. When a problem catches me, I stay on it until I understand why it happens, and I keep polishing long after it already works.
 
-### 🎯 Goals for 2027–2028
+I'm **passionate** about technology and I **work hard** for it: I study, build, break things and start again. What I don't know yet, I learn by building.
 
-- Ship LLM apps with evaluations and real users
-- Contribute to open-source AI projects
-- Publish research on LLMs for Brazilian Portuguese
+I'm a certified **Full Stack Developer**, with a 300-hour program by Codifica and **+praTi**. Now I'm on Harvard's **CS50P** and **GitHub Foundations**, and **CS50AI** is next.
 
-### 🧰 Tech
+<br clear="both" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+<img src="assets/title-building.png" width="100%" alt="What I'm building" />
 
-### 📊 GitHub stats
+<a href="https://business.luntrix.com.br"><img src="assets/luntrix.png" width="100%" alt="Luntrix for Business: see what your team gets done, as it happens. Goals, daily work and schedule in one place." /></a>
 
-<p align="left">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=fabriciocap&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fabriciocap&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
+**[School Task Manager](https://github.com/Gerenciador-de-Tarefas-Escolares/school-task-manager-front)**: a task dashboard for students. Team project, I build the React front-end.
 
-### 📌 Featured
+**[Library System](https://github.com/fabriciocap/exercicios_java)**: library management in Java and PostgreSQL.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [School Task Manager](https://github.com/Gerenciador-de-Tarefas-Escolares/school-task-manager-front) | Task dashboard for students (team project, I built the front-end) | React · Spring Boot |
-| [Library System](https://github.com/fabriciocap/exercicios_java) | Library management: OOP domain model, relational schema and SQL queries | Java · PostgreSQL |
+<img src="assets/title-tech.png" width="100%" alt="Tech I use" />
 
-### 📫 Contact
+<img src="assets/tech.png" width="100%" alt="Python, PyTorch, Hugging Face, Claude API, NumPy, pandas, scikit-learn, Jupyter, FastAPI, PostgreSQL, Docker, Linux, Git, GitHub Actions, pytest, TypeScript, React and Next.js" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabr%C3%ADcio-capeletti)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabriciocapeletti@gmail.com)
-[![Luntrix](https://img.shields.io/badge/Luntrix-7C3AED?style=for-the-badge&logoColor=white)](https://business.luntrix.com.br)
+<img src="assets/title-contact.png" width="100%" alt="Get in touch" />
+
+<a href="https://www.linkedin.com/in/fabr%C3%ADcio-capeletti"><img src="assets/button-linkedin.png" width="190" alt="LinkedIn" /></a>
+<a href="mailto:fabriciocapeletti@gmail.com"><img src="assets/button-email.png" width="190" alt="Email" /></a>
+<a href="https://business.luntrix.com.br"><img src="assets/button-luntrix.png" width="190" alt="Luntrix" /></a>
